@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel de teste — Radar Ofertas 360</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1F4B">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="adm">
+
+<div class="login" id="login">
+  <form class="login-card" id="loginForm">
+    <img src="assets/images/logo-mark.svg" alt="" width="52" height="52">
+    <h1>Painel de teste</h1>
+    <p class="login-warn"><strong>Autenticação demonstrativa, sem segurança real.</strong> Qualquer pessoa que abra esta página consegue ver a senha. Não use dados confidenciais.</p>
+    <label class="fld"><span>Senha de teste</span><input id="pw" type="password" autocomplete="off" placeholder="radar360" required></label>
+    <p class="err" id="loginErr" hidden>Senha incorreta. A senha de teste é <code>radar360</code>.</p>
+    <button class="btn btn-yellow" type="submit">Entrar</button>
+    <a class="back" href="./">Voltar para o site</a>
+  </form>
+</div>
+
+<div class="shell" id="app" hidden>
+  <aside class="side">
+    <a class="brand brand-inv" href="./"><img src="assets/images/logo-mark.svg" alt="" width="34" height="34"><span class="brand-text"><b>Radar</b><i>admin</i></span></a>
+    <nav class="side-nav" aria-label="Painel">
+      <a href="#/dashboard" data-nav="dashboard"><span data-icon="dash"></span>Dashboard</a>
+      <a href="#/produtos" data-nav="produtos"><span data-icon="box"></span>Produtos</a>
+      <a href="#/categorias" data-nav="categorias"><span data-icon="layers"></span>Categorias</a>
+      <a href="#/banners" data-nav="banners"><span data-icon="image"></span>Banners</a>
+      <a href="#/dados" data-nav="dados"><span data-icon="database"></span>Dados</a>
+    </nav>
+    <div class="side-foot">
+      <a href="./" target="_blank" rel="noopener"><span data-icon="external" data-size="18"></span>Ver site</a>
+      <button type="button" id="logout"><span data-icon="logout" data-size="18"></span>Sair</button>
+    </div>
+  </aside>
+  <main class="main" id="main">
+    <div class="demo-bar">Versão de teste: os dados ficam apenas neste navegador (LocalStorage). Para publicar as alterações, use <strong>Dados &gt; Exportar</strong>.</div>
+    <header class="topbar"><h1 id="viewTitle">Dashboard</h1><div id="topActions"></div></header>
+    <div id="view"></div>
+  </main>
+</div>
+
+<dialog class="dlg" id="confirmDlg"><form method="dialog"><h2 id="cTitle">Confirmar</h2><p id="cMsg"></p><div class="dlg-actions"><button class="btn btn-ghost" value="no">Cancelar</button><button class="btn btn-danger" value="yes" id="cOk">Confirmar</button></div></form></dialog>
+<dialog class="dlg dlg-lg" id="bannerDlg"><form id="bannerForm"><h2 id="bTitle">Banner</h2><div class="form-grid">
+  <label class="fld"><span>Título</span><input name="title" required maxlength="80"></label>
+  <label class="fld"><span>Texto de apoio</span><input name="subtitle" maxlength="140"></label>
+  <label class="fld"><span>Texto do botão</span><input name="cta" maxlength="40" placeholder="Ver ofertas"></label>
+  <label class="fld"><span>Destino do botão</span><input name="link" placeholder="secao:cupons, dept:casa ou https://…"></label></div>
+  <p class="hint">Destinos aceitos: <code>secao:superofertas|cupons|dia|vendidos|achadinhos</code>, <code>dept:id-do-departamento</code> ou um link completo (https://).</p>
+  <div class="fld"><span>Imagem do banner (ideal 1600 × 600)</span><div id="bannerPick"></div></div>
+  <label class="check"><input type="checkbox" name="active" checked> Banner ativo</label>
+  <div class="dlg-actions"><button class="btn btn-ghost" type="button" id="bCancel">Cancelar</button><button class="btn btn-navy" type="submit">Salvar banner</button></div></form></dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar Ofertas 360 — Seu radar de economia!</title>
+<meta name="description" content="Ofertas, cupons e descontos em eletrônicos, informática, casa, moda, beleza e muito mais, reunidos em um só lugar. Seu radar de economia!">
+<meta name="theme-color" content="#0B1F4B">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radar Ofertas 360">
+<meta property="og:title" content="Radar Ofertas 360 — Seu radar de economia!">
+<meta property="og:description" content="Ofertas, cupons e descontos de todo o Brasil em um só lugar.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#ofertas">Ir para as ofertas</a>
+
+<header class="site-header" id="top">
+  <div class="hdr">
+    <button class="icon-btn only-m" id="burger" type="button" aria-label="Abrir menu" aria-controls="drawer" aria-expanded="false" data-icon="menu"></button>
+    <a class="brand" href="./" aria-label="Radar Ofertas 360 — página inicial">
+      <img src="assets/images/logo-mark.svg" alt="" width="36" height="36">
+      <span class="brand-text"><b>Radar Ofertas</b><i>360</i></span>
+    </a>
+    <form class="search" id="searchForm" role="search" autocomplete="off">
+      <label class="sr" for="q">Buscar ofertas por produto ou categoria</label>
+      <span class="search-ico" data-icon="search" data-size="18"></span>
+      <input id="q" type="search" placeholder="Busque por produto ou categoria" aria-autocomplete="list" aria-controls="suggest" aria-expanded="false">
+      <ul class="suggest" id="suggest" role="listbox" aria-label="Sugestões" hidden></ul>
+    </form>
+    <nav class="nav only-d" aria-label="Principal">
+      <a href="#ofertas" data-link="ofertas">Ofertas</a>
+      <div class="mega-wrap">
+        <button id="megaBtn" type="button" aria-expanded="false" aria-controls="mega">Departamentos <span data-icon="chevron" data-size="16"></span></button>
+        <div class="mega" id="mega" hidden></div>
+      </div>
+    </nav>
+    <div class="socials only-d" id="socialsTop"></div>
+    <button class="icon-btn only-m" id="searchToggle" type="button" aria-label="Buscar" aria-expanded="false" data-icon="search"></button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head"><span class="brand-text"><b>Radar Ofertas</b><i>360</i></span><button class="icon-btn" id="drawerClose" type="button" aria-label="Fechar menu" data-icon="close"></button></div>
+  <a class="drawer-link" href="#ofertas" data-link="ofertas">Todas as ofertas</a>
+  <p class="drawer-title">Departamentos</p>
+  <div id="drawerDepts"></div>
+  <div class="socials drawer-soc" id="socialsDrawer"></div>
+</aside>
+
+<main id="main">
+  <section class="hero" aria-label="Destaques"><div class="carousel" id="carousel"></div></section>
+
+  <section class="wrap" aria-label="Seções de ofertas"><div class="tabs" id="tabs"></div></section>
+
+  <section class="wrap" aria-labelledby="deptTitle">
+    <h2 class="h2" id="deptTitle">Departamentos</h2>
+    <div class="depts" id="depts"></div>
+  </section>
+
+  <section class="wrap catalog" id="ofertas" aria-labelledby="ofTitle">
+    <div class="cat-head">
+      <div><h2 class="h2" id="ofTitle">Ofertas</h2><p class="muted" id="count" aria-live="polite">Carregando ofertas…</p></div>
+      <p class="notice">Preços sujeitos a alterações no site parceiro.</p>
+    </div>
+    <div class="toolbar" id="toolbar">
+      <label class="fld"><span>Categoria</span><select id="fCat"></select></label>
+      <label class="fld"><span>Preço mínimo</span><input id="fMin" inputmode="decimal" placeholder="R$ 0"></label>
+      <label class="fld"><span>Preço máximo</span><input id="fMax" inputmode="decimal" placeholder="Sem limite"></label>
+      <label class="fld"><span>Ordenar por</span><select id="fSort"><option value="relevancia">Relevância</option><option value="desconto">Maior desconto</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+      <button class="btn btn-ghost" id="clear" type="button">Limpar filtros</button>
+    </div>
+    <div class="chips" id="active" aria-label="Filtros ativos"></div>
+    <div class="grid" id="grid" aria-busy="true"></div>
+    <div class="more"><button class="btn btn-ghost" id="more" type="button" hidden>Mostrar mais ofertas</button></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap f-grid">
+    <div>
+      <a class="brand brand-inv" href="./" aria-label="Radar Ofertas 360 — início"><img src="assets/images/logo-mark.svg" alt="" width="36" height="36"><span class="brand-text"><b>Radar Ofertas</b><i>360</i></span></a>
+      <p class="f-text">Seu radar de economia! Reunimos ofertas, cupons e descontos de diferentes segmentos para você comprar com mais tranquilidade.</p>
+      <div class="socials" id="socialsFoot"></div>
+    </div>
+    <div>
+      <h3>Radar Ofertas 360</h3>
+      <ul class="f-list">
+        <li><button type="button" data-page="sobre">Sobre o Radar Ofertas 360</button></li>
+        <li><button type="button" data-page="privacidade">Política de privacidade</button></li>
+        <li><button type="button" data-page="termos">Termos de uso</button></li>
+        <li><button type="button" data-page="afiliados">Aviso sobre links de afiliados</button></li>
+        <li><button type="button" data-page="precos">Aviso sobre preços</button></li>
+        <li><a href="admin.html">Painel administrativo (teste)</a></li>
+      </ul>
+    </div>
+    <div><h3>Departamentos</h3><ul class="f-list" id="footDepts"></ul></div>
+  </div>
+  <div class="wrap f-bottom">
+    <p>Este site utiliza links de afiliados e pode receber comissão por compras, sem custo adicional para você. Preços sujeitos a alterações no site parceiro.</p>
+    <p class="beta">SITE EM CONSTRUÇÃO — VERSÃO DE TESTE</p>
+  </div>
+</footer>
+
+<dialog class="dlg" id="pageDlg" aria-labelledby="pageTitle">
+  <form method="dialog"><button class="icon-btn dlg-x" aria-label="Fechar" data-icon="close"></button></form>
+  <h2 id="pageTitle"></h2>
+  <div class="prose" id="pageBody"></div>
+</dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/utils.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/carousel.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
