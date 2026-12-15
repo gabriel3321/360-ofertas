@@ -1,0 +1,123 @@
+[
+  {
+    "id": "automotivos",
+    "name": "Automotivos",
+    "icon": "car",
+    "categories": [
+      "Acessórios internos",
+      "Limpeza automotiva",
+      "Som e multimídia",
+      "Cuidados e manutenção"
+    ]
+  },
+  {
+    "id": "eletronicos",
+    "name": "Eletrônicos",
+    "icon": "tv",
+    "categories": [
+      "TVs",
+      "Áudio",
+      "Câmeras e segurança",
+      "Games"
+    ]
+  },
+  {
+    "id": "informatica",
+    "name": "Informática",
+    "icon": "laptop",
+    "categories": [
+      "Notebooks",
+      "Periféricos",
+      "Armazenamento",
+      "Redes"
+    ]
+  },
+  {
+    "id": "celulares",
+    "name": "Celulares e acessórios",
+    "icon": "phone",
+    "categories": [
+      "Smartphones",
+      "Carregadores",
+      "Capas e películas",
+      "Fones"
+    ]
+  },
+  {
+    "id": "eletrodomesticos",
+    "name": "Eletrodomésticos",
+    "icon": "washer",
+    "categories": [
+      "Cozinha",
+      "Climatização",
+      "Limpeza",
+      "Lavanderia"
+    ]
+  },
+  {
+    "id": "casa",
+    "name": "Casa e cozinha",
+    "icon": "house",
+    "categories": [
+      "Utensílios",
+      "Organização",
+      "Cama e banho",
+      "Decoração"
+    ]
+  },
+  {
+    "id": "moda",
+    "name": "Moda e calçados",
+    "icon": "shirt",
+    "categories": [
+      "Tênis",
+      "Camisetas",
+      "Bolsas e mochilas",
+      "Relógios"
+    ]
+  },
+  {
+    "id": "beleza",
+    "name": "Beleza",
+    "icon": "sparkle",
+    "categories": [
+      "Cuidados com a pele",
+      "Cabelos",
+      "Perfumes",
+      "Maquiagem"
+    ]
+  },
+  {
+    "id": "ferramentas",
+    "name": "Ferramentas",
+    "icon": "wrench",
+    "categories": [
+      "Elétricas",
+      "Manuais",
+      "Jardinagem",
+      "Medição"
+    ]
+  },
+  {
+    "id": "esportes",
+    "name": "Esportes e lazer",
+    "icon": "ball",
+    "categories": [
+      "Fitness",
+      "Ciclismo",
+      "Camping",
+      "Futebol"
+    ]
+  },
+  {
+    "id": "pet",
+    "name": "Pet shop",
+    "icon": "paw",
+    "categories": [
+      "Cães",
+      "Gatos",
+      "Higiene",
+      "Acessórios"
+    ]
+  }
+]

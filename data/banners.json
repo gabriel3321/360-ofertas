@@ -1,0 +1,38 @@
+[
+ {
+  "id": "b1",
+  "title": "Superofertas da semana",
+  "subtitle": "Descontos em tecnologia, casa e muito mais, atualizados todos os dias.",
+  "cta": "Ver superofertas",
+  "link": "secao:superofertas",
+  "image": "assets/images/banners/banner-1.svg",
+  "active": true
+ },
+ {
+  "id": "b2",
+  "title": "Cupons para economizar ainda mais",
+  "subtitle": "Veja os produtos com cupom disponível no site parceiro.",
+  "cta": "Ver cupons",
+  "link": "secao:cupons",
+  "image": "assets/images/banners/banner-2.svg",
+  "active": true
+ },
+ {
+  "id": "b3",
+  "title": "Ofertas do dia",
+  "subtitle": "Preços que mudam rápido. Confira antes que acabem.",
+  "cta": "Ver ofertas do dia",
+  "link": "secao:dia",
+  "image": "assets/images/banners/banner-3.svg",
+  "active": true
+ },
+ {
+  "id": "b4",
+  "title": "Achadinhos para a sua casa",
+  "subtitle": "Utilidades bacanas por preços leves.",
+  "cta": "Explorar casa e cozinha",
+  "link": "dept:casa",
+  "image": "assets/images/banners/banner-4.svg",
+  "active": true
+ }
+]
